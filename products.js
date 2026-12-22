@@ -589,7 +589,7 @@ const products = [
      "name" : "Bento Cake",
      "seller" : "Bittybakes_Cakes",
      "description" : "Bento Cake",
-     "colors" : ["#8b1e2d","#4a2c2a","#f5d98b"],
+     "colors" : ["#4a2c2a","#f5d98b"],
      "category" : "food",
      "stock" : 4,
      "rating" : 0,
