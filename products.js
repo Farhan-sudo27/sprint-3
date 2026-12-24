@@ -137,7 +137,7 @@ const products = [
      "seller" : "Affordabless",
      "description" : "2in1 Tote Bag",
      "colors" : ["#72452e", "#e7a8b2", "#1a1a1a"],
-     "category" : "clothing",
+     "category" : "accessories",
      "stock" : 3,
      "rating" : 0,
      "reviews" : 0,
